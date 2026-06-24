@@ -7,6 +7,7 @@ Workforce Insights Dashboard is a Power BI-based analytics solution developed to
 ## Project Objective
 
 The objective of this project is to identify workforce trends, understand factors influencing employee attrition, and provide actionable insights that can help organizations improve employee retention and overall workforce performance.
+<img width="969" height="544" alt="image" src="https://github.com/user-attachments/assets/2197928a-aa02-4aa0-b57c-a0e8946e0c62" />
 
 ## Key Features
 
